@@ -1,0 +1,60 @@
+/* Reset default margins */
+body, h1, h2, p {
+  margin: 0;
+  padding: 0;
+}
+
+/* General styling */
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  background: #f9f9f9;
+  color: #333;
+}
+
+/* Hero section */
+.hero {
+  height: 100vh;
+  background: linear-gradient(to right, #4facfe, #00f2fe);
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 0 20px;
+}
+
+.hero-content h1 {
+  font-size: 2.5rem;
+}
+
+.hero-content p {
+  margin: 10px 0 20px;
+  font-size: 1.2rem;
+}
+
+.hero-content button {
+  padding: 10px 20px;
+  font-size: 1rem;
+  background: white;
+  color: #333;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.hero-content button:hover {
+  background: #ddd;
+}
+
+/* About section */
+.about {
+  padding: 50px 20px;
+  max-width: 800px;
+  margin: auto;
+}
+
+.about h2 {
+  margin-bottom: 20px;
+  text-align: center;
+}
